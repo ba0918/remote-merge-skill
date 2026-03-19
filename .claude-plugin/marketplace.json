@@ -1,0 +1,13 @@
+{
+  "name": "remote-merge-skill",
+  "owner": {
+    "name": "ba0918"
+  },
+  "plugins": [
+    {
+      "name": "remote-merge-skill",
+      "source": "./",
+      "description": "Claude Code skill for operating the remote-merge CLI — compare and merge files between local and remote servers via SSH."
+    }
+  ]
+}
