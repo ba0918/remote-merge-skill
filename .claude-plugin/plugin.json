@@ -1,6 +1,6 @@
 {
   "name": "remote-merge-skill",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Claude Code skill for operating the remote-merge CLI — compare and merge files between local and remote servers via SSH.",
   "author": {
     "name": "ba0918",
